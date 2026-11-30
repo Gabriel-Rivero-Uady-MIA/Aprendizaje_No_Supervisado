@@ -1,38 +1,38 @@
 # Registro global de la Unidad 1
 
-**Versión:** v1.0  
-**Fecha:** 27 de noviembre de 2026 (America/Mexico_City)  
+**Versión:** v1.1  
+**Fecha:** 30 de noviembre de 2026 (America/Merida)  
 **Control de incorporación y actualizaciones:** estudiante  
-**Estado inicial:** 32 secciones y 14 CT pendientes. Ninguna evidencia de aprendizaje registrada.
+**Estado:** propuesta completa para revisión e incorporación por el estudiante. 7 secciones verificadas en su alcance de cierre, 1 comprendida con cierre práctico parcial y 24 pendientes.
 
 ## 1. Propósito, procedencia y acceso efectivo
 
-Referencia persistente de los cinco chats y de su aplicación posterior en `06 — Miniproyecto 1`. Se conservan los 32 identificadores de sección y los 14 CT. Consultar fuentes o preparar actividades no constituye aprendizaje demostrado. Todo permanece **Pendiente**.
+Referencia persistente de los cinco chats y de su aplicación posterior en `06 — Miniproyecto 1`. Se conservan los 32 identificadores de sección y los 14 CT. Consultar fuentes o preparar actividades no constituye aprendizaje demostrado. Los estados de esta edición se sustentan en las evidencias de 01_KMeans.
 
-Fuentes de acuerdos: últimos cinco intercambios recuperados de `00_Chat_Maestro` (conversación `6b061f51-b7c0-83e8-a596-de10536e99c8`), plan de secciones/CT aportado por el estudiante y su revisión posterior del Chat Maestro. Esta revisión se incorpora antes de la adopción oficial y conserva **v1.0**.
+Fuentes de acuerdos: últimos cinco intercambios recuperados de `00_Chat_Maestro` (conversación `6b061f51-b7c0-83e8-a596-de10536e99c8`), plan de secciones/CT aportado por el estudiante y su revisión posterior del Chat Maestro (v1.0). Para v1.1: cierres S02.01–S02.08, evaluaciones, resultados compartidos y retroalimentación metodológica final de 01_KMeans, además del procedimiento de cierre precisado por el Chat Maestro y transmitido por el estudiante.
 
-### Acceso comprobado antes de corregir
+### Acceso comprobado
 
 | Recurso | Acceso y consulta efectiva | Límite concreto |
 |---|---|---|
-| Seis presentaciones PDF, sesiones 1–6 | Acceso al contenido confirmado; extracción textual, revisión del índice de páginas y lectura de las diapositivas citadas en las fichas. P01–P06 en §8. | No se realizó revisión visual exhaustiva de todas las figuras; una extracción textual no conserva todo su contenido gráfico. |
-| Cinco transcripciones, sesiones 2–6 | Sin acceso a los archivos en esta tarea. | No adjuntas aquí, ausentes del directorio de trabajo y de los árboles de ambos repositorios inspeccionados. Las marcas temporales aportadas se conservan como referencias reportadas, sin contraste directo. |
+| Seis presentaciones PDF, sesiones 1–6 | Acceso al contenido confirmado en v1.0; extracción textual, revisión del índice de páginas y lectura de las diapositivas citadas en las fichas. P01–P06 en §8. P01 y P02 estudiadas en 01_KMeans. | No se realizó revisión visual exhaustiva de todas las figuras; una extracción textual no conserva todo su contenido gráfico. |
+| Cinco transcripciones, sesiones 2–6 | Disponibles en el proyecto durante 01_KMeans. S2 consultada por revisión temática; S3 consultada hasta aproximadamente 15:10. | No se certifica lectura exhaustiva línea por línea de S2 ni contraste de los restantes intervalos de S3–S6. |
 | Miniproyecto1-Agrupamiento.pdf | Acceso y lectura de sus cuatro páginas, incluidas estructura, requisitos y rúbrica. MP en §8. | Se verifica la versión fijada en §8, sin suponer cambios posteriores. |
-| Instrucciones vigentes del proyecto de estudio | Sin acceso a su texto íntegro. | La lista de proyectos confirma su existencia, pero las herramientas disponibles no exponen sus instrucciones. No hay una copia local. Los acuerdos transferidos no sustituyen su verificación. |
-| Sitio del profesor | Acceso HTTP 200 a la portada confirmado; repositorio fuente accesible por el conector GitHub. | No se afirma revisión exhaustiva del sitio. El intento inicial con el buscador web falló; el acceso directo posterior funcionó. |
-| Repositorio personal, commit indicado | Árbol y contenido de las seis notebooks consultados; seis PDF y consigna localizados. | Revisión estática; no se ejecutaron notebooks ni se certifican sus salidas guardadas. |
+| Instrucciones vigentes del proyecto de estudio | Disponibles en 01_KMeans; antes no accesibles en la tarea de v1.0. | Los próximos chats deben consultar las instrucciones vigentes y el registro incorporado. |
+| Sitio del profesor | Acceso HTTP 200 a la portada confirmado en v1.0; repositorio fuente accesible por el conector GitHub. Comparación durante S02.07 sin cambios respecto al commit de §8. | No se afirma revisión exhaustiva del sitio. La consulta directa de la portada al iniciar 01_KMeans no produjo respuesta útil. |
+| Repositorio personal, commit indicado | Árbol y contenido de las seis notebooks consultados en v1.0; seis PDF y consigna localizados. N1 y N2 revisados nuevamente durante S02.07. Registro v1.0 consultado al preparar v1.1. | Revisión estática por el tutor; las ejecuciones de N1 son del estudiante. No se certifica que sus cambios locales estén en GitHub. |
 
-**Falta de acceso** a transcripciones e instrucciones no significa que no existan. **Falta de ejecución** de notebooks tampoco significa falta de acceso: su código sí se consultó. No se sustituyen fuentes oficiales por bibliografía externa; R1–R10 quedan exclusivamente como complemento.
+**Falta de acceso** a transcripciones e instrucciones en v1.0 no significa que no existan. **Falta de ejecución** de notebooks tampoco significa falta de acceso: su código sí se consultó. No se sustituyen fuentes oficiales por bibliografía externa; R1–R10 quedan exclusivamente como complemento.
 
 El 80% de preparación citado en el Chat Maestro no es avance académico. Las convenciones operativas conservadas de la emisión anterior se identifican como tales y no se presentan como nuevos acuerdos históricos.
 
-## 2. Tracker global inicial
+## 2. Tracker global
 
-**Avance: 0/32 secciones verificadas (0%). CT verificadas: 0/14.** No hay autonomía evaluada ni aprendizaje consolidado por evidencia. El porcentaje cuenta secciones sin ponderar dificultad o tiempo.
+**Avance: 7/32 secciones verificadas (21.875%). CT verificadas: 9/14 en su alcance conceptual inicial (64.3%).** Una sección con cierre parcial y 24 pendientes; tres CT con evidencia parcial y dos pendientes. El porcentaje cuenta secciones sin ponderar dificultad o tiempo; no es calificación ni porcentaje de dominio.
 
 | Chat | Estado | Verificadas |
 |---|---|---:|
-| 01_KMeans | Pendiente | 0/8 |
+| 01_KMeans | Cerrado; práctica parcial | 7/8 |
 | 02_Jerarquico | Pendiente | 0/5 |
 | 03_GMM | Pendiente | 0/6 |
 | 04_Densidad_Espectral | Pendiente | 0/6 |
@@ -40,7 +40,7 @@ El 80% de preparación citado en el Chat Maestro no es avance académico. Las co
 
 El tracker de cada sección se integra en §3 para evitar estados duplicados.
 
-**Convención de estados de esta edición:** Pendiente → En estudio → Comprendido → Verificado. `Requiere refuerzo` puede reabrir una sección. Comprendido exige evidencia conceptual identificable; Verificado exige cubrir el alcance de cierre acordado, incluida la práctica cuando corresponda. Si queda práctica pendiente, registrar dónde se comprobará y no declarar verificación integral. Cada CT requiere evidencia propia; no hereda automáticamente el estado de una sección.
+**Convención de estados de esta edición:** Pendiente → En estudio → Comprendido → Verificado. `Requiere refuerzo` puede reabrir una sección. Comprendido exige evidencia conceptual identificable; Verificado exige cubrir el alcance de cierre acordado, incluida la práctica cuando corresponda. Si queda práctica pendiente, registrar dónde se comprobará y no declarar verificación integral. Cada CT requiere evidencia propia; no hereda automáticamente el estado de una sección. Un cierre parcial autorizado no es una reprobación. Los ejercicios complementarios omitidos no se convierten automáticamente en pendientes académicos.
 
 ## 3. Mapa académico y tracker de las 32 secciones
 
@@ -48,22 +48,50 @@ Orden aprobado: `01_KMeans → 02_Jerarquico → 03_GMM → 04_Densidad_Espectra
 
 ### 01_KMeans — Fundamentos y K-means
 
-Sesión 2 · 8 secciones · Sin dependencias de chats anteriores. Integra fundamentos de sesión 1. Fuentes principales: P01 y P02; implementaciones manuales N1–N2. La presentación P02, diapositivas 27–35, desarrolla además scikit-learn sobre Iris. Revisión de K-means en transcripción S3, 00:00–15:10: referencia reportada, pendiente de contraste. Fundamentos, preparación y distancias sustentan inercia e inicialización; implementación e interpretación integran lo anterior.
+Sesión 2 · 8 secciones · Sin dependencias de chats anteriores. Integra fundamentos de sesión 1. Fuentes principales: P01 y P02; implementaciones manuales N1–N2. La presentación P02, diapositivas 27–35, desarrolla además scikit-learn sobre Iris. Revisión de K-means en transcripción S3, 00:00–15:10: contrastada en 01_KMeans. Fundamentos, preparación y distancias sustentan inercia e inicialización; implementación e interpretación integran lo anterior.
 
 | ID | Sección | Objetivo aprobado | Estado |
 |---|---|---|---|
-| S02.01 | Fundamentos del agrupamiento | Comprender qué aprende un algoritmo sin etiquetas. | Pendiente |
-| S02.02 | Exploración y escalamiento | Justificar las transformaciones de los datos. | Pendiente |
-| S02.03 | Distancias y similitud | Comprender cómo se determina la cercanía entre observaciones. | Pendiente |
-| S02.04 | Centroides e inercia | Entender qué optimiza K-means. | Pendiente |
-| S02.05 | Algoritmo de Lloyd e inicialización | Comprender convergencia, mínimos locales, semillas y reinicios. | Pendiente |
-| S02.06 | Selección de k y limitaciones | Interpretar el codo, la silueta y los supuestos geométricos. | Pendiente |
-| S02.07 | Implementación práctica | Entender la implementación manual y utilizar scikit-learn. | Pendiente |
-| S02.08 | Interpretación y cierre | Explicar los resultados y justificar las decisiones. | Pendiente |
+| S02.01 | Fundamentos del agrupamiento | Comprender qué aprende un algoritmo sin etiquetas. | Verificado |
+| S02.02 | Exploración y escalamiento | Justificar las transformaciones de los datos. | Verificado conceptualmente |
+| S02.03 | Distancias y similitud | Comprender cómo se determina la cercanía entre observaciones. | Verificado |
+| S02.04 | Centroides e inercia | Entender qué optimiza K-means. | Verificado |
+| S02.05 | Algoritmo de Lloyd e inicialización | Comprender convergencia, mínimos locales, semillas y reinicios. | Verificado conceptualmente |
+| S02.06 | Selección de k y limitaciones | Interpretar el codo, la silueta y los supuestos geométricos. | Verificado |
+| S02.07 | Implementación práctica | Entender la implementación manual y utilizar scikit-learn. | Comprendido — cierre parcial |
+| S02.08 | Interpretación y cierre | Explicar los resultados y justificar las decisiones. | Verificado conceptualmente |
+
+#### Evidencias de cierre — 01_KMeans (2026-11-30)
+
+Localizador común: conversación `01_KMeans`, evaluaciones numeradas y actividades P01–P04.1. Los siguientes registros contienen los siete campos de cierre de §6. Evaluación formativa, no calificación oficial. Total teórico: 81/83 respuestas de selección múltiple en primer intento y 2/2 refuerzos; no incluye casos abiertos ni P01 práctica.
+
+| Sección | Estado | Modalidad | Evidencia real | Autonomía | CT relacionados | Pendientes |
+|---|---|---|---|---|---|---|
+| S02.01 | Verificado | Selección múltiple y caso abierto | 15/15; caso de vehículos: rechazó asignar calidad sin estudiar las mediciones y especificaciones. | Autónomo | CT-01 / S02.01 | Reutilizar en validación e interpretación. |
+| S02.02 | Verificado conceptualmente | Selección múltiple y caso industrial | 22/22; 4/4 criterios: justificó escalamiento robusto, investigar extremos y comparar pipelines. | Autónomo | CT-02 / S02.02; CT-11 / S02.06 | Comparación experimental de escalamiento en MP. |
+| S02.03 | Verificado | Selección múltiple y refuerzo | 23/24; refuerzo 18.1 correcto (relación coseno y euclidiana cuadrática en vectores unitarios); evaluaciones 15–20. | Predominantemente autónomo; refuerzo asistido | CT-03 / S02.03; CT-10 / S04.02 preliminar | Aplicar Mahalanobis en GMM. |
+| S02.04 | Verificado | Selección múltiple y casos abiertos | 5/5; 8/8 criterios en casos 22 y 24: menor inercia no garantiza utilidad; prefirió optimización alternada a búsqueda exhaustiva por costo. | Autónomo | CT-04 / S02.04 | Conectar inercia y Ward en S03.02. |
+| S02.05 | Verificado conceptualmente | Selección múltiple y casos | 6/6; 11/11 criterios en casos 27, 29 y complemento 29.1: convergencia no garantiza mínimo global; distinguió init, n_init y random_state; propuso variar semillas y comparar particiones. | Autónomo | CT-05 / S02.05; CT-08 / S02.06; CT-12 / S06.04 preliminar | Semillas fijas y reproducibilidad experimental en próximas aplicaciones. |
+| S02.06 | Verificado | Selección múltiple, casos y refuerzo | 10/11, refuerzo 35.1 correcto (medoide como observación real); 9/9 criterios en casos 32–33: detectó grupo pequeño de silueta negativa y propuso comparar k=3 y k=4 sin usar variedad. | Predominantemente autónomo | CT-06, CT-07, CT-08, CT-11 / S02.06 | Aplicar métricas y selección de k con bibliotecas. |
+| S02.07 | Comprendido — cierre parcial | Ejecución guiada e interpretación | P01 (2/2 conceptuales), P02, P03 y P04.1; resultados detallados debajo. | Implementación guiada; interpretación conceptual predominantemente autónoma | CT-01 / S02.01, CT-03 / S02.03, CT-04 / S02.04, CT-05 / S02.05, CT-08 / S02.06, CT-13 / S02.08 | Aplicación con scikit-learn, selección experimental de k, preprocesamiento y validación. |
+| S02.08 | Verificado conceptualmente | Integración de evidencia previa, sin nueva evaluación por decisión del estudiante | Casos 22, 24, 27, 29, 32, 33 y P02–P04.1 sustentan interpretación y justificación de decisiones. | Autónomo según razonamientos previos, no evaluación independiente nueva | CT-13 / S02.08; CT-01 / S02.01; CT-04 / S02.04; CT-06–08 / S02.06 | Perfilado completo en S06.05, validación cuantitativa y externa en S06.03–S06.06. |
+
+**Evidencia práctica S02.07 — N1 (miniKmeans.ipynb).** El estudiante ejecutó el código original y celdas complementarias propuestas por el tutor, compartiendo salidas y capturas:
+
+- P01: 490 observaciones, dos características, seis grupos generadores; `C.shape=(4,6)`, `p.shape=(2,490)`, `c.shape=(490,)`. Entorno local uv y kernel funcionales. Comprendió que C contiene parámetros generadores y no centroides aprendidos.
+- P02: distancia cuadrática entre (2,3) y (5,7) = 25; Random Partition produce centroides próximos a la media global (-246.18357598, 126.12593137). Consistencia de conteos de `c_init` y `cont_init` confirmada mediante `np.array_equal` tras una discrepancia entre capturas. Esta prueba no valida por sí sola coordenadas. El estudiante anticipó que Lloyd podría recuperar los grupos sin garantía.
+- P03: inercia inicial 158394905.92264855; tras asignar 131655451.17566799; tras actualizar 42134204.29652016 (reducción aproximada 73.40%). Conteos [191,81,0,0,54,164]; grupos 2 y 3 vacíos, centroides en el origen. Distinguió estabilidad de centroides de calidad y propuso mejorar la inicialización.
+- P04.1: nueva inicialización sobre el mismo dataset; cinco iteraciones, `Cestim.shape=(2,6)`, `evolC.shape=(12,6)`; cinco grupos efectivos, un vacío final. Centroides y gráfica compatibles con cuatro concentraciones recuperadas y dos fusionadas (generadores 1 y 4); no se calcularon asignaciones finales ni ARI. Último estado registrado igual a Cestim; columnas 0 y 1 de evolC iguales. Confirmación de la duplicación señalada por el profesor en S3; no se aplicó la corrección.
+
+**Alcance de la práctica y decisión de cierre:** la finalidad demostrativa de N1 (comprender Lloyd sin biblioteca y observar sus límites) se considera cubierta. El estudiante detuvo la práctica tras P04.1 porque la descomposición manual, las comprobaciones reiteradas y los experimentos adicionales excedían la utilidad pedagógica buscada. P04.2 (corrección de evolC), P04.3 (repetición controlada manual) y P04.4 (comparación manual) quedan documentados como propuestas no realizadas y prescindibles, no como tareas obligatorias pendientes. La reproducibilidad y comparación de inicializaciones siguen siendo competencias aplicables con bibliotecas cuando aporten valor. N2 y el laboratorio Iris no fueron ejecutados; completar esos ejemplos íntegros es opcional, pero sus competencias relevantes de aplicación deben recuperarse en problemas nuevos. No se realizó prueba autónoma de implementación. No confundir comprensión del código con capacidad de desarrollar modelos de forma independiente.
+
+**Pendientes académicos transferibles:** aplicar KMeans con scikit-learn en un caso nuevo, elegir parámetros y k con evidencia, comparar preprocesamiento, evaluar métricas, establecer semillas y verificar reproducibilidad, estabilidad por remuestreo, perfilado en unidades originales y estandarizadas, validación externa. Recuperar en las siguientes prácticas, S06 o MP según corresponda; no exigir regresar a N1 para cada competencia.
+
+**Nota de precisión:** la inercia 248 de P02 diapositiva 14 es correcta; el tutor había sugerido erróneamente 247 y lo corrigió en el cierre S02.06. No altera la evaluación.
 
 ### 02_Jerarquico — Agrupamiento jerárquico
 
-Sesión 3 · 5 secciones. Dependencias aprobadas: S02.02, S02.03, S02.04 y S02.06. Fuentes: P03 y N3. Ward e inercia se conectan explícitamente en P03, diapositivas 14 y 33. Enlaces y dendrogramas preparan implementación y comparación final.
+Sesión 3 · 5 secciones. Dependencias aprobadas: S02.02, S02.03, S02.04 y S02.06. Fuentes: P03 y N3. Ward e inercia se conectan explícitamente en P03, diapositivas 14 y 33. Enlaces y dendrogramas preparan implementación y comparación final. Reutilizar CT-02, CT-03, CT-04 y CT-06 ya verificados; concentrarse en los criterios de enlace, jerarquías y aplicación con SciPy, sin repetir fundamentos completos.
 
 | ID | Sección | Objetivo aprobado | Estado |
 |---|---|---|---|
@@ -75,7 +103,7 @@ Sesión 3 · 5 secciones. Dependencias aprobadas: S02.02, S02.03, S02.04 y S02.0
 
 ### 03_GMM — Mezclas gaussianas
 
-Sesión 4 · 6 secciones. Dependencias aprobadas: S02.03, S02.04, S02.05 y S02.06. Fuentes: P04 y N4; Mahalanobis también en P01, diapositiva 24. Continuación en transcripción S5, 00:00–09:27: referencia reportada, pendiente de contraste. Gaussianas y covarianza preparan EM, selección e interpretación.
+Sesión 4 · 6 secciones. Dependencias aprobadas: S02.03, S02.04, S02.05 y S02.06. Fuentes: P04 y N4; Mahalanobis también en P01, diapositiva 24. Continuación en transcripción S5, 00:00–09:27: referencia reportada, pendiente de contraste. Gaussianas y covarianza preparan EM, selección e interpretación. Reutilizar CT-03, CT-05, CT-06, CT-08; ampliar CT-10, con evidencia preliminar de S02.03.
 
 | ID | Sección | Objetivo aprobado | Estado |
 |---|---|---|---|
@@ -88,7 +116,7 @@ Sesión 4 · 6 secciones. Dependencias aprobadas: S02.03, S02.04, S02.05 y S02.0
 
 ### 04_Densidad_Espectral — Densidad y conectividad
 
-Sesión 5 · 6 secciones. Dependencias aprobadas: S02.02, S02.03, S02.06, S03.02, S03.03 y S04.02. Fuentes: P05 y N5. OPTICS y espectral mantienen menor prioridad; el PDF del miniproyecto confirma que son opcionales. Geometría y parámetros preparan comparación e interpretación.
+Sesión 5 · 6 secciones. Dependencias aprobadas: S02.02, S02.03, S02.06, S03.02, S03.03 y S04.02. Fuentes: P05 y N5. OPTICS y espectral mantienen menor prioridad; el PDF del miniproyecto confirma que son opcionales. Geometría y parámetros preparan comparación e interpretación. Reutilizar CT-02, CT-03, CT-08 y ampliar CT-11 en su componente de ruido algorítmico.
 
 | ID | Sección | Objetivo aprobado | Estado |
 |---|---|---|---|
@@ -101,7 +129,7 @@ Sesión 5 · 6 secciones. Dependencias aprobadas: S02.02, S02.03, S02.06, S03.02
 
 ### 05_Validacion — Validación e interpretación
 
-Sesión 6 · 7 secciones. Dependencias aprobadas: todos los chats anteriores. Fuentes: P06 y N6. Índices, estabilidad y perfilado confluyen en S06.06 y en la justificación de S06.07. P06, diapositivas 11 y 20, explicita límites de índices internos y estabilidad.
+Sesión 6 · 7 secciones. Dependencias aprobadas: todos los chats anteriores. Fuentes: P06 y N6. Índices, estabilidad y perfilado confluyen en S06.06 y en la justificación de S06.07. P06, diapositivas 11 y 20, explicita límites de índices internos y estabilidad. Recuperar codo, silueta, geometría, reproducibilidad e interpretación; ampliar CT-12 y CT-13 y verificar CT-14.
 
 | ID | Sección | Objetivo aprobado | Estado |
 |---|---|---|---|
@@ -115,95 +143,95 @@ Sesión 6 · 7 secciones. Dependencias aprobadas: todos los chats anteriores. Fu
 
 ## 4. Fichas de los 14 conocimientos transversales
 
-Los orígenes y ampliaciones son **previstos**, sin aprendizaje efectivamente demostrado. Las metas siguientes son planes, no logros. Las referencias P son materiales del profesor consultados y enlazados en §8; las R son complementarias. Se indican diapositivas o páginas físicas del PDF, contadas desde 1; las citadas coinciden con el número visible de diapositiva. La inspección académica no cambia el estado del estudiante.
+Se conservan orígenes y ampliaciones aprobados. Las metas son planes, no logros; el estado y la evidencia real distinguen el alcance verificado. Las referencias P son materiales del profesor consultados y enlazados en §8; las R son complementarias. Se indican diapositivas o páginas físicas del PDF, contadas desde 1; las citadas coinciden con el número visible de diapositiva. La inspección académica no cambia el estado del estudiante. Las evidencias nuevas de esta edición proceden de 01_KMeans, cierre del 30 de noviembre de 2026.
 
 ### CT-01 — Aprendizaje sin etiquetas
 
-- **Estado:** Pendiente.
+- **Estado:** Verificado.
 - **Origen previsto:** S02.01. **Ampliaciones previstas:** S06.01.
 - **Meta:** Explicar qué estructura se busca sin etiquetas y por qué se evalúa su utilidad.
 - **Material del profesor verificado:** P01, diapositiva 16 (flujo sin etiquetas), y P06, diapositiva 5 (formas de validar).
 - **Referencias complementarias verificadas:** R1, R2.
 - **Aplicación prevista al miniproyecto:** Fundamentación del problema y evaluación.
 - **Evidencia futura pertinente:** Explicación propia que distinga agrupamiento y clasificación.
-- **Evidencia real:** ninguna. **Autonomía:** no evaluada. **Conocimiento consolidado por el estudiante:** aún no registrado.
+- **Evidencia real:** S02.01, 15/15 y caso de vehículos: no asignar calidad sin estudiar características; S02.07 P01, distingue etiquetas generadoras de entradas al modelo. **Autonomía:** conceptual autónoma, práctica guiada. **Conocimiento consolidado:** agrupamiento descubre estructuras sin etiquetas; utilidad y significado requieren interpretación.
 
 ### CT-02 — Exploración y escalamiento
 
-- **Estado:** Pendiente.
+- **Estado:** Verificado conceptualmente.
 - **Origen previsto:** S02.02. **Ampliaciones previstas:** S05.02, S06.06.
 - **Meta:** Justificar transformaciones y escala según datos y distancia.
 - **Material del profesor verificado:** P01, diapositivas **18–19** (efecto de escala y transformaciones); P02, diapositivas 25 y 34 (escala, atípicos y contraste en Iris).
 - **Referencias complementarias verificadas:** R1, R3.
 - **Aplicación prevista al miniproyecto:** Exploración, preprocesamiento y transformaciones documentadas.
 - **Evidencia futura pertinente:** Anticipar y comprobar el efecto de cambiar escalas.
-- **Evidencia real:** ninguna. **Autonomía:** no evaluada. **Conocimiento consolidado por el estudiante:** aún no registrado.
+- **Evidencia real:** S02.02, 22/22 y caso industrial 4/4; justificó RobustScaler ante extremos, investigar origen y comparar transformaciones. **Autonomía:** autónoma conceptual. **Conocimiento consolidado:** EDA, escalamiento por característica, normalización por observación, transformaciones, redundancia y efecto sobre distancias. Pendiente contraste experimental escalar/no escalar.
 
 ### CT-03 — Distancias y similitud
 
-- **Estado:** Pendiente.
+- **Estado:** Verificado.
 - **Origen previsto:** S02.03. **Ampliaciones previstas:** S03.02, S04.02, S05.02.
 - **Meta:** Relacionar cercanía, representación y algoritmo.
 - **Material del profesor verificado:** P01, diapositivas 23–24 (Minkowski y Mahalanobis); P03, diapositiva 11 (distancias entre grupos).
 - **Referencias complementarias verificadas:** R1, R4, R6.
 - **Aplicación prevista al miniproyecto:** Justificación de métricas, enlaces y vecindades.
 - **Evidencia futura pertinente:** Comparar distancias y defender una elección en un caso nuevo.
-- **Evidencia real:** ninguna. **Autonomía:** no evaluada. **Conocimiento consolidado por el estudiante:** aún no registrado.
+- **Evidencia real:** S02.03, 23/24 y refuerzo 18.1 correcto; P02 práctica distancia cuadrática = 25. **Autonomía:** predominantemente autónoma conceptual, refuerzo asistido, práctica guiada. **Conocimiento consolidado:** métricas, similitudes, efecto de escala y dimensionalidad; relación coseno y euclidiana cuadrática en vectores normalizados. Ampliar Mahalanobis en GMM.
 
 ### CT-04 — Centroides e inercia
 
-- **Estado:** Pendiente.
+- **Estado:** Verificado.
 - **Origen previsto:** S02.04. **Ampliaciones previstas:** S03.02, S06.02.
 - **Meta:** Explicar distancias cuadráticas al centroide y su relación con Ward.
 - **Material del profesor verificado:** P02, diapositiva 7 (inercia); P03, diapositivas 14 y **33** (Ward y comparación con K-means).
 - **Referencias complementarias verificadas:** R1, R4.
 - **Aplicación prevista al miniproyecto:** K-means, codo y comparación con Ward.
 - **Evidencia futura pertinente:** Interpretar cambios de inercia sin equipararlos automáticamente a mayor calidad.
-- **Evidencia real:** ninguna. **Autonomía:** no evaluada. **Conocimiento consolidado por el estudiante:** aún no registrado.
+- **Evidencia real:** S02.04, 5/5 y 8/8 criterios de casos 22 y 24; P03 práctica, reducción 73.40% en una iteración, sin recuperar todos los grupos. **Autonomía:** conceptual autónoma, práctica guiada. **Conocimiento consolidado:** media, suma de distancias cuadráticas, Huygens, optimización alternada, menor inercia no implica mayor utilidad. Ampliar Ward.
 
 ### CT-05 — Reproducibilidad
 
-- **Estado:** Pendiente.
+- **Estado:** Verificado conceptualmente.
 - **Origen previsto:** S02.05. **Ampliaciones previstas:** S04.03, S06.04.
 - **Meta:** Distinguir repetibilidad con configuración fija de robustez frente a cambios.
 - **Material del profesor verificado:** P02, diapositivas 13 y 16–17 (mínimos locales, inicialización y reinicios); P04, diapositiva 15; P06, diapositivas 19–20. MP, §5, exige semillas fijas.
 - **Referencias complementarias verificadas:** R2, R5, R8.
 - **Aplicación prevista al miniproyecto:** Semillas, reinicios, versiones y remuestreo.
 - **Evidencia futura pertinente:** Repetir un experimento y explicar variaciones.
-- **Evidencia real:** ninguna. **Autonomía:** no evaluada. **Conocimiento consolidado por el estudiante:** aún no registrado.
+- **Evidencia real:** S02.05, 6/6 y 11/11 criterios de casos y complemento; P01 práctica reconoce efecto de regenerar datos; P02–P04.1 observa inicializaciones distintas y grupos vacíos. **Autonomía:** conceptual autónoma, práctica guiada. **Conocimiento consolidado:** init, n_init, random_state, mínimos locales y diferencia entre repetibilidad y estabilidad. Pendiente prueba controlada con semillas en aplicación relevante; no exige P04.3 manual.
 
 ### CT-06 — Selección del número de grupos
 
-- **Estado:** Pendiente.
+- **Estado:** Verificado.
 - **Origen previsto:** S02.06. **Ampliaciones previstas:** S03.03, S04.04, S06.02.
 - **Meta:** Combinar criterios y reconocer que pueden discrepar.
 - **Material del profesor verificado:** P02, diapositivas 19–20, **22 y 30** (codo, silueta y decisión); P04, diapositiva 22 (BIC/AIC y número de componentes).
 - **Referencias complementarias verificadas:** R1, R5, R7.
 - **Aplicación prevista al miniproyecto:** Codo, dendrogramas, silueta y BIC/AIC según modelo.
 - **Evidencia futura pertinente:** Justificar una selección ante criterios discrepantes.
-- **Evidencia real:** ninguna. **Autonomía:** no evaluada. **Conocimiento consolidado por el estudiante:** aún no registrado.
+- **Evidencia real:** S02.06, evaluaciones 30 y 33; propone k=3 y k=4 en caso hipotético por evolución de inercia/silueta, interpretación de particiones y relevancia; rechaza uso de variedad de Seeds. **Autonomía:** autónoma conceptual. **Conocimiento consolidado:** seleccionar candidatos por múltiples criterios y objetivo, no por una métrica aislada. Aplicación experimental pendiente.
 
 ### CT-07 — Silueta
 
-- **Estado:** Pendiente.
+- **Estado:** Verificado conceptualmente.
 - **Origen previsto:** S02.06. **Ampliaciones previstas:** S06.02.
 - **Meta:** Interpretar cohesión y separación, incluida la variación entre grupos.
 - **Material del profesor verificado:** P02, diapositiva 20 (definición); P06, diapositiva 11 (sesgos geométricos).
 - **Referencias complementarias verificadas:** R7, R2.
 - **Aplicación prevista al miniproyecto:** Selección y comparación con análisis geométrico.
 - **Evidencia futura pertinente:** Interpretar valores y límites del promedio de silueta.
-- **Evidencia real:** ninguna. **Autonomía:** no evaluada. **Conocimiento consolidado por el estudiante:** aún no registrado.
+- **Evidencia real:** S02.06, evaluación 31 (3/3) y caso 32 (4/4); identifica grupo pequeño con media negativa oculto por promedio global favorable; propone investigar tamaños y geometría. **Autonomía:** autónoma conceptual. **Conocimiento consolidado:** silueta individual, grupo alternativo, media global y diagrama, calidad geométrica frente a utilidad. Implementación pendiente.
 
 ### CT-08 — Supuestos geométricos
 
-- **Estado:** Pendiente.
+- **Estado:** Verificado en alcance conceptual de K-means.
 - **Origen previsto:** S02.06. **Ampliaciones previstas:** S04.02, S05.01.
 - **Meta:** Reconocer geometrías que favorecen o dificultan cada familia.
 - **Material del profesor verificado:** P02, diapositiva 24; P04, diapositivas 5–6; P05, diapositiva **4**; P06, diapositiva **11** (supuestos y sesgos).
 - **Referencias complementarias verificadas:** R1, R5, R9.
 - **Aplicación prevista al miniproyecto:** Selección de algoritmos y explicación de límites.
 - **Evidencia futura pertinente:** Anticipar resultados en grupos alargados o no convexos.
-- **Evidencia real:** ninguna. **Autonomía:** no evaluada. **Conocimiento consolidado por el estudiante:** aún no registrado.
+- **Evidencia real:** S02.05 regiones de Voronoi; S02.06 evaluación 34 (3/3), distingue isotropía de igualdad de varianzas, influencia de tamaños y límites del escalamiento. P02–P04.1 práctica ilustra limitaciones de inicialización incluso en geometría favorable. **Autonomía:** conceptual autónoma, práctica guiada. **Conocimiento consolidado:** convexidad, anisotropía, dispersión, tamaños y límites de K-means. Comparar otras familias posteriormente.
 
 ### CT-09 — Jerarquías y enlace simple
 
@@ -218,47 +246,47 @@ Los orígenes y ampliaciones son **previstos**, sin aprendizaje efectivamente de
 
 ### CT-10 — Covarianza y correlación
 
-- **Estado:** Pendiente.
+- **Estado:** En estudio; evidencia preliminar.
 - **Origen previsto:** S04.02. **Ampliaciones previstas:** S05.01.
 - **Meta:** Relacionar dependencia entre variables, orientación y dispersión.
 - **Material del profesor verificado:** P01, diapositiva 24; P04, diapositivas 6 y 18 (covarianza, orientación y restricciones).
 - **Referencias complementarias verificadas:** R5, R6.
 - **Aplicación prevista al miniproyecto:** Covarianzas GMM y análisis geométrico.
 - **Evidencia futura pertinente:** Interpretar covarianza y su efecto geométrico.
-- **Evidencia real:** ninguna. **Autonomía:** no evaluada. **Conocimiento consolidado por el estudiante:** aún no registrado.
+- **Evidencia real:** S02.03 bloque 3, evaluación 17 (4/4) sobre Mahalanobis y covarianza; el estudiante preguntó por diferencia entre covarianza y correlación y se aclaró su relación y dependencia de unidades. **Autonomía:** autónoma en la comprobación de distancia; alcance CT aún parcial. **Conocimiento consolidado:** fundamentos de Mahalanobis y dispersión; falta aplicación completa de covarianzas GMM en S04.02.
 
 ### CT-11 — Ruido y valores atípicos
 
-- **Estado:** Pendiente.
+- **Estado:** Verificado en alcance inicial de valores atípicos.
 - **Origen previsto:** S02.06. **Ampliaciones previstas:** S05.02, S06.02.
 - **Meta:** Distinguir observaciones atípicas de la etiqueta de ruido de un algoritmo.
 - **Material del profesor verificado:** P02, diapositiva 25 (atípicos); P05, diapositiva 7 (núcleo, frontera y ruido); MP, §4.5, exige declarar el tratamiento del ruido.
 - **Referencias complementarias verificadas:** R2, R3, R9.
 - **Aplicación prevista al miniproyecto:** Sensibilidad, cobertura y política de ruido.
 - **Evidencia futura pertinente:** Justificar qué observaciones se evalúan y cuáles se excluyen.
-- **Evidencia real:** ninguna. **Autonomía:** no evaluada. **Conocimiento consolidado por el estudiante:** aún no registrado.
+- **Evidencia real:** S02.02 caso industrial; S02.06 evaluación 35, reconoce que RobustScaler no cambia media ni distancias cuadráticas de K-means; refuerzo 35.1 correcto sobre medoides. **Autonomía:** predominantemente autónoma conceptual. **Conocimiento consolidado:** investigar origen de extremos, no eliminar automáticamente, distinguir preprocesamiento robusto de algoritmo robusto. El componente de etiqueta de ruido permanece pendiente hasta S05.02.
 
 ### CT-12 — Estabilidad
 
-- **Estado:** Pendiente.
+- **Estado:** En estudio; evidencia preliminar.
 - **Origen previsto:** S06.04. **Ampliaciones previstas:** Miniproyecto.
 - **Meta:** Valorar sensibilidad al remuestreo sin confundir estabilidad con validez sustantiva.
 - **Material del profesor verificado:** P06, diapositivas 19 y **20** (remuestreo y límites); N6, celdas 8–9; MP, §4.5, exige al menos 30 repeticiones en al menos tres métodos.
 - **Referencias complementarias verificadas:** R8, R10.
 - **Aplicación prevista al miniproyecto:** Diseño y comparación de repeticiones.
 - **Evidencia futura pertinente:** Definir remuestreo, observaciones comparables y medida de acuerdo.
-- **Evidencia real:** ninguna. **Autonomía:** no evaluada. **Conocimiento consolidado por el estudiante:** aún no registrado.
+- **Evidencia real:** S02.05 complemento 29.1, propone variar semillas y comparar particiones independientemente de sus identificadores. **Autonomía:** autónoma en ese razonamiento. **Conocimiento consolidado:** diferencia inicial entre estabilidad frente a inicializaciones y reproducibilidad; remuestreo, ARI y evaluación sistemática pendientes.
 
 ### CT-13 — Interpretación de grupos
 
-- **Estado:** Pendiente.
+- **Estado:** Comprendido parcialmente.
 - **Origen previsto:** S02.08. **Ampliaciones previstas:** S06.05.
 - **Meta:** Describir perfiles observados sin atribuir causalidad por agrupar.
 - **Material del profesor verificado:** P02, diapositiva 32 (centros en unidades originales); P06, diapositiva 22 (perfilado y cautelas).
 - **Referencias complementarias verificadas:** R1, R2.
 - **Aplicación prevista al miniproyecto:** Perfiles, visualizaciones y explicación final.
 - **Evidencia futura pertinente:** Describir diferencias relevantes y sus límites con datos.
-- **Evidencia real:** ninguna. **Autonomía:** no evaluada. **Conocimiento consolidado por el estudiante:** aún no registrado.
+- **Evidencia real:** S02.01 caso de vehículos, S02.06 casos 32–33, P02–P04.1 práctica y cierre S02.08 por evidencia previa; distingue asignaciones, utilidad, convergencia y recuperación de estructuras. **Autonomía:** razonamiento predominantemente autónomo, práctica guiada. **Conocimiento consolidado:** interpretación geométrica y relevancia no automática; perfilado completo con características en unidades originales y estandarizadas pendiente.
 
 ### CT-14 — Validación externa
 
@@ -269,7 +297,7 @@ Los orígenes y ampliaciones son **previstos**, sin aprendizaje efectivamente de
 - **Referencias complementarias verificadas:** R2, R10.
 - **Aplicación prevista al miniproyecto:** ARI, NMI y contingencia contra la variedad de Seeds, reservada para validación externa.
 - **Evidencia futura pertinente:** Interpretar acuerdo sin asumir equivalencia entre clases y grupos.
-- **Evidencia real:** ninguna. **Autonomía:** no evaluada. **Conocimiento consolidado por el estudiante:** aún no registrado.
+- **Evidencia real:** ninguna evaluación específica; comparación espacial demostrativa en N1 no acredita validación externa cuantitativa. **Autonomía:** no evaluada en este CT. **Conocimiento consolidado por el estudiante:** aún no registrado.
 
 **Reutilización:** citar CT y sección de origen conjuntamente: `CT-02 / S02.02`. Las ampliaciones conservarán origen y añadirán sección, fecha, alcance y evidencia. Una ampliación prevista no es retención demostrada. Pueden registrarse otras reutilizaciones sin cambiar la asignación inicial aprobada.
 
@@ -289,7 +317,7 @@ Evaluar comprensión conceptual, razonamiento, implementación e interpretación
 
 Presentar pregunta y opciones identificadas sin revelar inicialmente la solución. El estudiante responde en la conversación mediante letra, texto u opción interactiva disponible. Registrar pregunta, opciones, respuesta elegida, intento, resultado y retroalimentación. Si se usa una interfaz interactiva, conservar la respuesta también en el chat: un clic sin registro recuperable no basta. Este Markdown es estático y no implementa botones ni captura respuestas.
 
-Dar retroalimentación después de responder. Conservar el intento inicial aunque se corrija después. Un acierto aislado no demuestra por sí solo razonamiento o implementación; pedir justificación cuando sea necesaria.
+Dar retroalimentación después de responder. Conservar el intento inicial aunque se corrija después. Un acierto aislado no demuestra por sí solo razonamiento o implementación; pedir justificación cuando sea necesaria. **Comprobar respuestas no autoriza avanzar:** separar retroalimentación y siguiente bloque, permitiendo dudas y esperando indicación explícita del estudiante. Evitar cálculos manuales repetitivos y preguntas redundantes; evaluar competencias de IA, no velocidad aritmética. Identificar inequívocamente observaciones, pares, diferencias y distancias. No generalizar una observación puntual a toda la metodología sin autorización; conservar rigor técnico y aclarar expresiones concretas.
 
 ### Voz y autonomía
 
@@ -303,7 +331,13 @@ Permitir respuestas orales en el mismo chat cuando el modo de voz esté disponib
 
 Durante el estudio se pregunta libremente; en evaluación se reduce asistencia gradualmente. Registrar ayuda observada y autoinforme de herramientas externas. El chat no puede verificar otras herramientas; ausencia de preguntas no certifica autonomía.
 
-Realizar pruebas de implementación adicionales al notebook oficial cuando aporten evidencia relevante, preferentemente al cierre de cada chat: cinco posibles cierres integradores, con dificultad adaptable. Preferir casos o datasets nuevos que requieran decisiones e interpretación. Distinguir práctica guiada de evaluación independiente. Ninguna prueba se ha realizado en v1.0.
+Realizar pruebas de implementación adicionales al notebook oficial cuando aporten evidencia relevante, preferentemente al cierre de cada chat: cinco posibles cierres integradores, con dificultad adaptable. Preferir casos o datasets nuevos que requieran decisiones e interpretación. Distinguir práctica guiada de evaluación independiente. En v1.1 existe práctica guiada sobre N1, sin prueba autónoma de desarrollo.
+
+### Alcance de la práctica y oportunidad de mejora identificada en 01_KMeans
+
+El estudiante explicó que la implementación manual de K-means tenía finalidad demostrativa: entender el concepto sin biblioteca, no profundizar en el cálculo manual. El tutor prolongó esa fase con desgloses de NumPy, comprobaciones repetidas y experimentos adicionales, desplazando la aplicación con scikit-learn y una implementación nueva. El costo de lectura y tiempo fue desproporcionado respecto a su aporte. No se presenta esta interpretación del propósito como una instrucción textual del profesor; es la observación del estudiante, coherente con la revisión demostrativa de S3.
+
+Para futuras prácticas, distinguir tres objetivos antes de planificar: **comprensión** (leer y explicar el código, observar resultados), **aplicación** (usar bibliotecas, seleccionar parámetros, evaluar e interpretar en un problema nuevo) y **desarrollo interno** (implementar desde cero el algoritmo cuando tenga justificación académica). Una implementación nueva de un problema no significa reescribir internamente el algoritmo. Priorizar la aplicación propia cuando la comprensión ya esté demostrada; no convertir cada operación o celda en una evaluación separada. Mantener ejemplos oficiales como base, sin exigir repetirlos íntegramente si la competencia se acredita por otra vía. Reducir texto, visualizaciones y checklists que no aporten evidencia nueva. No convertir ejercicios opcionales omitidos en deuda académica. Esta mejora responde a la observación específica sobre la práctica de K-means; no implica eliminar implementaciones manuales futuras ni reducir automáticamente el rigor de toda la teoría. El estudiante conserva control del ritmo, código y ejecución.
 
 ## 6. Formato y protocolo del tracker local
 
@@ -329,16 +363,15 @@ Registro global consultado: [versión y fecha]
 
 Estos son los **siete campos obligatorios de cierre**. Añadir intentos, ayudas, dimensiones o detalles técnicos solo cuando la complejidad de la evaluación lo justifique. La respuesta de selección múltiple debe quedar registrada en la conversación; no basta indicar que se hizo un cuestionario.
 
-
 | Evento | Tracker local | Registro global |
 |---|---|---|
 | Inicio de sección | Actualizar sección activa. | Consultar antecedentes y pendientes. |
 | Cierre de sección | Registrar evidencia y estado. | Preparar cambios si corresponde. |
 | Ampliación de CT | Registrar aporte y origen. | Proponer ampliación con evidencia. |
-| Cierre del chat | Consolidar cierres y pendientes. | Entregar actualización para decisión del estudiante. |
+| Cierre del chat | Consolidar cierres y pendientes. | Entregar documento Markdown completo integrado y handoff breve para decisión del estudiante. |
 | Inicio del siguiente chat | Inicializar desde versión vigente. | Consultar versión incorporada por el estudiante. |
 
-Consolidar preferentemente al finalizar cada chat, salvo transferencia anticipada necesaria. No reemplazar el registro 32 veces ni asumir que una propuesta ya se incorporó. Si falta versión vigente, explicitar incertidumbre. Conservar evidencia contradictoria y proponer una comprobación específica.
+Consolidar preferentemente al finalizar cada chat, salvo transferencia anticipada necesaria. No reemplazar el registro 32 veces ni asumir que una propuesta ya se incorporó. Si falta versión vigente, explicitar incertidumbre. Conservar evidencia contradictoria y proponer una comprobación específica. Conforme al procedimiento precisado por el Chat Maestro al cierre de 01_KMeans: consultar el archivo vigente del repositorio, integrar cambios en sus apartados correspondientes, preservar contenidos no afectados, entregar el archivo completo y un handoff breve de resultados, pendientes, cambios y mejoras. No agregar un apéndice independiente de actualización ni modificar directamente el repositorio sin autorización. El estudiante revisa, aprueba e incorpora. Puede autorizar cierre parcial o integración de evidencia previa sin nuevas evaluaciones; registrar alcance y diferenciar actividades omitidas de competencias pendientes.
 
 ## 7. Requisitos oficiales del miniproyecto y precauciones académicas
 
@@ -391,17 +424,17 @@ Apoyo técnico: S02.05, secciones de implementación de los cinco chats y CT-05.
 
 ### Particularidades verificadas de notebooks y materiales
 
-Las seis notebooks N1–N6 se leyeron en el commit personal indicado en §8. **Revisión estática, no ejecución nueva**; las salidas guardadas no certifican reproducción actual ni autonomía del estudiante. Las celdas se numeran desde 1 en el JSON del notebook; se incluye ID cuando existe.
+Las seis notebooks N1–N6 se leyeron en el commit personal indicado en §8. **Revisión estática por el tutor**; las salidas guardadas no certifican reproducción actual ni autonomía del estudiante. Las celdas se numeran desde 1 en el JSON del notebook; se incluye ID cuando existe.
 
 1. **Densidad:** N5, celda 11, ID `440f2cbc`, calcula `k = len(set(y) - {-1})` y lo pasa a K-means y espectral. Aunque su introducción dice reservar etiquetas para evaluar, esta celda sí las usa para fijar k. Es una demostración sintética y **no debe trasladarse al miniproyecto**, que lo prohíbe. Relación: CT-06 y CT-14.
 2. **Estabilidad:** N6, celdas 8–9, función `estabilidad`, ID `686180f2`, aplica remuestreo **solo a K-means**, con B=50 por defecto. Su resumen tabular presenta media y mínimo; el entregable exige **media y dispersión**, en **al menos tres métodos** y 30 repeticiones o más. Copiar el laboratorio no cubre por sí solo el requisito. Relación: CT-05 y CT-12.
-3. **Sesión 2:** N1, celda 4, implementa manualmente `Kmeans`; N2, celda 7, contiene umbralización iterativa de imagen. Además, P02 desarrolla un laboratorio con **scikit-learn sobre Iris**, diapositivas 27–35. El estudio de S02.07 debe contemplar ambas fuentes; no asumir que las dos notebooks reproducen todo lo desarrollado en las diapositivas.
+3. **Sesión 2:** N1, celda 4, implementa manualmente `Kmeans`; N2, celda 7, contiene umbralización iterativa de imagen. Además, P02 desarrolla un laboratorio con **scikit-learn sobre Iris**, diapositivas 27–35. El estudio de S02.07 contempla ambas fuentes; no asumir que las dos notebooks reproducen todo lo desarrollado en las diapositivas. N1 fue comprendido y ejecutado por el estudiante en 01_KMeans; N2 e Iris no ejecutados. La revisión de S3 confirma que el historial evolC se almacena antes del recálculo, duplicando la posición inicial. El estudiante verificó la duplicación, pero no aplicó la corrección. La aplicación de KMeans con biblioteca sigue pendiente; no es obligatorio completar todos los experimentos manuales propuestos por el tutor.
 
 Distinguir código, Markdown, salida guardada y salida recién ejecutada; estado del kernel y orden de ejecución pueden ocultar dependencias. Leer una solución o ejecutar celdas dadas es práctica guiada. La evidencia futura debe identificar resultado real y ayuda recibida; añadir archivo/celda cuando sea necesario. No se modifica material original. No se prescribe aquí cómo implementar el miniproyecto.
 
 ## 8. Fuentes oficiales, conexiones y bibliografía complementaria
 
-Consulta de fuentes oficiales: **27 de noviembre de 2026**. Las localizaciones académicas anteriores fueron contrastadas con el texto de los PDF. No se infiere aprendizaje del estudiante a partir de esa consulta.
+Consulta de fuentes oficiales de base: **27 de noviembre de 2026**. Las localizaciones académicas anteriores fueron contrastadas con el texto de los PDF. No se infiere aprendizaje del estudiante a partir de esa consulta. En 01_KMeans se consultaron P01, P02, N1, N2 y transcripciones S2/S3 con los alcances de §1. Última comparación del repositorio fuente durante S02.07: sin cambios respecto al commit de referencia. El 30 de noviembre se volvió a consultar el registro global vigente, SHA `9d973aa31b72cb303c57d93f4efc2c271439bf10` (v1.0).
 
 ### Materiales principales del profesor
 
@@ -417,7 +450,7 @@ Consulta de fuentes oficiales: **27 de noviembre de 2026**. Las localizaciones a
 
 ### Notebooks del repositorio personal
 
-Commit consultado: `c265bc2811d9a630fe1d9d6d5f3af1fc1cca25ed`. Las celdas fuente y Markdown fueron leídas; no se ejecutaron ni se validaron todas las salidas o figuras guardadas.
+Commit consultado en v1.0: `c265bc2811d9a630fe1d9d6d5f3af1fc1cca25ed`. Las celdas fuente y Markdown fueron leídas; no se ejecutaron por el tutor ni se validaron todas las salidas o figuras guardadas. En S02.07 se confirmaron N1 y N2 sin cambios respecto a ese commit (SHA de blob N1 `d0e47ee364b891cec4b14e0ba99883ddca962856`, N2 `36b6eb1466260b4db3d12a23bb439b9431f1138a`). Resultados prácticos de N1: §3, ejecuciones del estudiante, sin verificar incorporación de sus cambios locales al repositorio.
 
 - **N1:** [miniKmeans.ipynb](https://github.com/Gabriel-Rivero-Uady-MIA/Aprendizaje_No_Supervisado/blob/c265bc2811d9a630fe1d9d6d5f3af1fc1cca25ed/Unidad%201/2_K-medias/miniKmeans.ipynb).
 - **N2:** [ejemploUmbralizaciónDeImagen.ipynb](https://github.com/Gabriel-Rivero-Uady-MIA/Aprendizaje_No_Supervisado/blob/c265bc2811d9a630fe1d9d6d5f3af1fc1cca25ed/Unidad%201/2_K-medias/ejemploUmbralizaci%C3%B3nDeImagen.ipynb).
@@ -428,19 +461,19 @@ Commit consultado: `c265bc2811d9a630fe1d9d6d5f3af1fc1cca25ed`. Las celdas fuente
 
 ### Conexiones de transcripciones reportadas por el Chat Maestro
 
-**Sin contraste directo:** no se accedió a las cinco transcripciones S2–S6. Se conservan las referencias aportadas para continuidad, con su estado de verificación separado de los PDF. No se presentan como citas textuales ni como contenido comprobado de esos intervalos.
+En v1.0 no se accedió a las cinco transcripciones S2–S6. En 01_KMeans estuvieron disponibles; se consultó S2 temáticamente (incluido enfoque profesionalizante al inicio) y S3 hasta aproximadamente 15:10. Se conservan las referencias reportadas para continuidad, con estado de contraste separado de los PDF. No se presentan como citas textuales ni contenido comprobado los intervalos aún no revisados.
 
-| Transcripción e intervalo reportado | Conexión prevista | Secciones/CT | Contraste disponible en otros materiales |
+| Transcripción e intervalo reportado | Conexión prevista | Secciones/CT | Contraste disponible |
 |---|---|---|---|
-| S3, 00:00–15:10 | Revisión de K-means. | S02.07; CT-04, CT-05 | N1 muestra implementación manual; no verifica el intervalo oral. |
-| S3, 01:12:32–01:13:10 | Ward e inercia. | S03.02; CT-04 | P03, diapositivas 14 y 33, confirma la conexión conceptual. |
+| S3, 00:00–15:10 | Revisión de K-means. | S02.07; CT-04, CT-05 | Contrastado en transcripción: revisión de N1, historial evolC (08:44–09:57), ejecuciones distintas y grupos vacíos. |
+| S3, 01:12:32–01:13:10 | Ward e inercia. | S03.02; CT-04 | P03, diapositivas 14 y 33, confirma la conexión conceptual; intervalo oral pendiente. |
 | S4, 01:45–02:43 | Relación GMM/K-means. | S04.03, S04.06; CT-08 | P04, diapositivas 5 y 16, desarrolla esa relación. |
 | S5, 00:00–09:27 | Continuación de Mahalanobis. | S04.02; CT-03, CT-10 | P01, diapositiva 24, y P04, diapositiva 6, sustentan el concepto. |
 | S5, 30:19–31:30 | Limitaciones geométricas. | S05.01; CT-08 | P05, diapositiva 4, presenta formas no convexas. |
 | S5, 01:06:26–01:06:53 | HDBSCAN y enlace simple. | S05.03; CT-09 | P05, diapositiva 16, confirma la conexión conceptual. |
 | S6, 48:26–50:31 | Sesgos de métricas internas. | S06.02; CT-07, CT-08 | P06, diapositiva 11, los desarrolla. |
 
-Pendiente de acceso: las cinco transcripciones e instrucciones vigentes del proyecto. Al disponer de ellas, contrastar texto, marcas temporales y diferencias de versión. La verificación por PDF de un concepto no verifica el momento exacto de una grabación.
+Pendiente de contraste: resto de S3 y conexiones S4–S6, en los chats correspondientes. Consultar las instrucciones vigentes en cada chat. La verificación por PDF de un concepto no verifica el momento exacto de una grabación.
 
 ### Bibliografía externa: solo material complementario
 
@@ -472,15 +505,18 @@ Cada actualización identificará fecha, versión base/nueva, autor de propuesta
 | Versión | Fecha | Cambio | Evidencia de aprendizaje incorporada |
 |---|---|---|---|
 | v1.0 | 2026-11-27 | Revisión previa a incorporación: fuentes oficiales, referencias CT, requisitos y rúbrica de MP, cautelas de notebooks y cierre local de siete campos. Se mantienen identificadores, objetivos, dependencias y evaluación. | Ninguna; todo el aprendizaje permanece Pendiente. |
+| v1.1 | 2026-11-30 | Consolidación integrada de 01_KMeans propuesta por el tutor académico a solicitud del estudiante. Base v1.0, SHA 9d973aa31b72cb303c57d93f4efc2c271439bf10. Actualización de tracker, fichas CT, evidencia, acceso, continuidad y metodología; sin cambiar IDs ni objetivos. Incorporación pendiente de revisión del estudiante. | 7 secciones verificadas, S02.07 cierre parcial autorizado tras P04.1, 9 CT verificados en alcance inicial, 3 parciales y 2 pendientes; evidencias en §§3–4. |
 
 ### Continuidad
 
-- Estudiante: decidir incorporación y compartir versión vigente.
-- Preparación: definir instrucciones iniciales de los cinco chats, actividad distinta de esta emisión.
-- Fuentes: obtener y contrastar las cinco transcripciones y las instrucciones vigentes; PDF y notebooks ya fueron consultados con los alcances de §1.
-- Aprendizaje: iniciar S02.01 y registrar evidencia real antes de cambiar estados.
+- Estudiante: revisar v1.1, decidir incorporación y compartir versión vigente; no se ha modificado GitHub.
+- Preparación: consultar instrucciones iniciales de 02_Jerarquico, confirmar versiones de P03, N3 y Transcript_Sesion_3.txt. Usar los antecedentes de §§3–4 para no repetir conceptos verificados.
+- Fuentes: contrastar intervalos pendientes de S3–S6 según la sesión; materiales y referencias de v1.0 conservados con los alcances de §1.
+- Aprendizaje: iniciar S03.01. Priorizar jerarquías, enlaces, Ward, dendrogramas y aplicación con bibliotecas; recuperar competencias pendientes de K-means en prácticas relevantes, no completar automáticamente los experimentos manuales omitidos.
+- Entorno: en S02.07 se utilizó un `.venv` independiente en `Unidad 1/2_K-medias` administrado con uv. El estudiante planteó considerar un entorno global de Unidad 1 a partir de la siguiente sesión; aún no decidido.
 
-La emisión de este documento no acredita estudio, ejecución de notebooks ni avance del miniproyecto.
+La emisión de v1.1 no acredita actividades distintas de las evidencias consignadas ni avance de ejecución del miniproyecto.
+
 ### Decisiones operativas adicionales y alcance de esta revisión
 
-No se añade metodología de implementación ni se modifican estados de aprendizaje. Se conservan, rotuladas como convenciones de la edición anterior, las definiciones operativas de estados y el esquema de versionado; no se atribuyen a una nueva aprobación histórica. Para trazabilidad se añaden identificadores documentales P01–P06, MP y N1–N6, enlaces fijados a commits y celdas contadas desde 1. Estos identificadores de fuentes no sustituyen ni renumeran Sxx.xx o CT-xx. La copia corregida se entrega separada de la anterior, manteniendo nombre y versión v1.0 por solicitud del estudiante.
+Se mantienen las definiciones operativas de estados, el esquema de versionado y los identificadores documentales P01–P06, MP y N1–N6, enlaces fijados a commits y celdas contadas desde 1, establecidos en v1.0. Estos identificadores de fuentes no sustituyen ni renumeran Sxx.xx o CT-xx. No se añade metodología de implementación del miniproyecto. La copia completa actualizada se entrega separada del repositorio, con nombre original y versión v1.1, conforme a la solicitud del estudiante. La base se consultó por el conector GitHub; por falta de acceso directo a sus bytes desde el entorno de archivos, la copia se reconstruyó a partir del texto recuperado. Se preservaron apartados, objetivos, fichas, requisitos y referencias; no se certifica identidad textual byte a byte de las partes no modificadas. Revisar el diff antes de incorporar.
